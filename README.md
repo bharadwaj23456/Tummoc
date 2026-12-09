@@ -1,37 +1,51 @@
-# Tummoc – SwiftUI Shopping Application
+# Tummoc — SwiftUI Shopping Experience
 
-A SwiftUI shopping application demonstrating a product-selection and shopping-cart experience.
-
-## Overview
-
-Tummoc allows users to browse available ingredients, select the items they need, add them to a shopping cart and review their selections.
-
-The project demonstrates practical SwiftUI application development and state-driven UI updates.
+A SwiftUI sample application for browsing items and managing a simple shopping workflow. The project demonstrates state-driven screens, reusable views, and view-model based state management.
 
 ## Features
 
-- Browse available ingredients.
-- Select products for shopping.
-- Add selected items to the shopping cart.
-- Manage favourites and selected categories.
-- Review the shopping experience through a SwiftUI interface.
+- Browse the available item catalogue.
+- Explore items by category.
+- Open item details.
+- Add and remove items from favourites.
+- Add items to a cart and review the selection.
 
-## Technical Highlights
+## Built With
 
 - Swift
 - SwiftUI
-- ObservableObject and Published state
-- MVVM-style view-model organisation
-- State-driven interface updates
+- `ObservableObject` and `@Published` for observable screen state
+- A view / view-model / model folder structure
 
-## Current Limitations
+## Project Structure
 
-Payment gateway integration has not been implemented.
+```text
+tummoc/
+├── Model/       # Item model
+├── View/        # Main, detail, cart, favourites and category views
+└── ViewModel/   # Main screen state and actions
+```
 
-## Project
+## Run Locally
 
-[View source code](https://github.com/bharadwaj23456/Tummoc)
+1. Clone this repository.
+2. Open `tummoc.xcodeproj` in Xcode.
+3. Select the app scheme and an available iOS simulator.
+4. Build and run.
 
-## About
+The project does not currently include a payment gateway. The repository is presented as a sample shopping experience, not a production commerce system.
 
-This project demonstrates SwiftUI development, application state management and the implementation of a shopping-oriented user experience.
+## Areas Demonstrated
+
+- Composing screens with SwiftUI.
+- Sharing observable state between views.
+- Modelling item selection, favourites and cart interactions.
+- Organising UI code into separate view and model files.
+
+## Screenshots
+
+Screenshots are not included yet. Add captures from a real simulator run here when available.
+
+## Repository
+
+[Browse the source code](https://github.com/bharadwaj23456/Tummoc)
